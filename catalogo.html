@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Lotes y Cabañas — Cabañas del Horizonte | General Rodríguez</title>
+  <meta name="description" content="Explorá el catálogo completo de lotes y cabañas disponibles en Cabañas del Horizonte. Lotes Bosque, Lotes Laguna, Cabañas Classic y Premium en General Rodríguez, Buenos Aires." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Lato:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER
+  ============================================= -->
+  <header class="site-header" role="banner">
+    <div class="header-main">
+      <div class="container">
+        <a href="index.html" class="site-logo" aria-label="Cabañas del Horizonte — Inicio">
+          <span class="logo-name">Cabañas del Horizonte</span>
+          <span class="logo-tagline">Tu terreno · Tu cabaña · Tu lugar</span>
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="catalogo.html" class="active">Catálogo</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" aria-label="Menú móvil">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+
+  <!-- ============================================
+       PAGE HERO
+  ============================================= -->
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Inicio</a> &rsaquo; Catálogo</p>
+      <h1 id="page-title">Catálogo de lotes y cabañas</h1>
+      <p>Encontrá el lote o la cabaña que se adapta a tu proyecto de vida. Filtrá por tipo y conocé cada opción en detalle.</p>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       FILTROS
+  ============================================= -->
+  <div class="catalogo-filters" role="search" aria-label="Filtrar propiedades por categoría">
+    <div class="container">
+      <div class="filters-inner">
+        <div class="filter-btns" role="group" aria-label="Categorías">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="bosque">Lotes Bosque</button>
+          <button class="filter-btn" data-filter="laguna">Lotes Laguna</button>
+          <button class="filter-btn" data-filter="classic">Cabañas Classic</button>
+          <button class="filter-btn" data-filter="premium">Cabañas Premium</button>
+        </div>
+        <p class="filter-info" aria-live="polite">9 propiedades encontradas</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================
+       GRILLA DE PRODUCTOS
+  ============================================= -->
+  <main class="catalogo-main" id="main-content">
+    <div class="container">
+      <div class="productos-grid" id="catalogo-grid">
+
+
+        <!-- ===== LOTES BOSQUE ===== -->
+
+        <!-- Bosque Norte -->
+        <article class="producto-card" id="bosque-norte" data-categoria="bosque" aria-label="Lote Bosque Norte">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de lote Bosque Norte — terreno con árboles nativos, amplitud visual -->
+            <img src="assets/img/lote-bosque-norte.jpg"
+                 alt="Lote Bosque Norte — 500 m² con vegetación nativa"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Lotes Bosque</p>
+            <h2 class="card-nombre">Lote Bosque Norte</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>500 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>45 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>2</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>1</strong> baño</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=bosque-norte" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bosque Sur -->
+        <article class="producto-card" id="bosque-sur" data-categoria="bosque" aria-label="Lote Bosque Sur">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de lote Bosque Sur — terreno más grande, sombra de árboles, sendero interno -->
+            <img src="assets/img/lote-bosque-sur.jpg"
+                 alt="Lote Bosque Sur — 600 m² en sector sur del predio"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Lotes Bosque</p>
+            <h2 class="card-nombre">Lote Bosque Sur</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>600 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>55 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>3</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>1</strong> baño</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=bosque-sur" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bosque Centenario -->
+        <article class="producto-card" id="bosque-centenario" data-categoria="bosque" aria-label="Lote Bosque Centenario">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de lote Bosque Centenario — árboles grandes, terreno amplio, ideal para familia -->
+            <img src="assets/img/lote-bosque-centenario.jpg"
+                 alt="Lote Bosque Centenario — 800 m² con árboles centenarios"
+                 loading="lazy" />
+            <span class="producto-badge badge-programada">Entrega programada</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Lotes Bosque</p>
+            <h2 class="card-nombre">Lote Bosque Centenario</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>800 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>55 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>3</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>1</strong> baño</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=bosque-centenario" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- ===== LOTES LAGUNA ===== -->
+
+        <!-- Laguna Este -->
+        <article class="producto-card" id="laguna-este" data-categoria="laguna" aria-label="Lote Laguna Este">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de lote Laguna Este — vista al espejo de agua desde el frente del lote -->
+            <img src="assets/img/lote-laguna-este.jpg"
+                 alt="Lote Laguna Este — 450 m² con frente al espejo de agua"
+                 loading="lazy" />
+            <span class="producto-badge badge-programada">Entrega programada</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Lotes Laguna</p>
+            <h2 class="card-nombre">Lote Laguna Este</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>450 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>40 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>2</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-water" aria-hidden="true"></i> Vista laguna</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=laguna-este" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Laguna Privilegiado -->
+        <article class="producto-card" id="laguna-privilegiado" data-categoria="laguna" aria-label="Lote Laguna Privilegiado">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de lote Laguna Privilegiado — vista panorámica a la laguna, terreno de esquina o frente amplio -->
+            <img src="assets/img/lote-laguna-privilegiado.jpg"
+                 alt="Lote Laguna Privilegiado — 700 m² con frente amplio a la laguna"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Lotes Laguna</p>
+            <h2 class="card-nombre">Lote Laguna Privilegiado</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>700 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>60 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>3</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-water" aria-hidden="true"></i> Vista laguna</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=laguna-privilegiado" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- ===== CABAÑAS CLASSIC ===== -->
+
+        <!-- Classic A -->
+        <article class="producto-card" id="classic-a" data-categoria="classic" aria-label="Cabaña Classic A">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de cabaña Classic A — exterior sencillo y cálido, madera natural, jardín pequeño -->
+            <img src="assets/img/cabana-classic-a.jpg"
+                 alt="Cabaña Classic A — 45 m² de madera en lote de 500 m²"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Cabañas Classic</p>
+            <h2 class="card-nombre">Cabaña Classic A</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>500 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>45 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>2</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>1</strong> baño</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=classic-a" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Classic B -->
+        <article class="producto-card" id="classic-b" data-categoria="classic" aria-label="Cabaña Classic B">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de cabaña Classic B — un poco más grande, deck exterior, 3 ambientes -->
+            <img src="assets/img/cabana-classic-b.jpg"
+                 alt="Cabaña Classic B — 55 m² con deck exterior en lote de 600 m²"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Cabañas Classic</p>
+            <h2 class="card-nombre">Cabaña Classic B</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>600 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>55 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>3</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>1</strong> baño</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=classic-b" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- ===== CABAÑAS PREMIUM ===== -->
+
+        <!-- Premium Horizonte -->
+        <article class="producto-card" id="premium-horizonte" data-categoria="premium" aria-label="Cabaña Premium Horizonte">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de cabaña Premium Horizonte — fachada elegante, terminaciones de calidad, jardín cuidado -->
+            <img src="assets/img/cabana-premium-horizonte.jpg"
+                 alt="Cabaña Premium Horizonte — 75 m² con terminaciones de primera"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Cabañas Premium</p>
+            <h2 class="card-nombre">Cabaña Premium Horizonte</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>800 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>75 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>3</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>2</strong> baños</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=premium-horizonte" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Premium Vista -->
+        <article class="producto-card" id="premium-vista" data-categoria="premium" aria-label="Cabaña Premium Vista">
+          <div class="card-img-wrap">
+            <!-- placeholder: foto real de cabaña Premium Vista — la más grande, deck amplio, vistas abiertas, materiales nobles -->
+            <img src="assets/img/cabana-premium-vista.jpg"
+                 alt="Cabaña Premium Vista — 90 m² con deck amplio y vistas abiertas"
+                 loading="lazy" />
+            <span class="producto-badge badge-disponible">Disponible</span>
+          </div>
+          <div class="card-body">
+            <p class="card-cat">Cabañas Premium</p>
+            <h2 class="card-nombre">Cabaña Premium Vista</h2>
+            <div class="card-specs">
+              <div class="spec"><i class="fa-solid fa-ruler-combined" aria-hidden="true"></i> <strong>1.000 m²</strong> terreno</div>
+              <div class="spec"><i class="fa-solid fa-house" aria-hidden="true"></i> <strong>90 m²</strong> cabaña</div>
+              <div class="spec"><i class="fa-solid fa-door-open" aria-hidden="true"></i> <strong>4</strong> ambientes</div>
+              <div class="spec"><i class="fa-solid fa-bath" aria-hidden="true"></i> <strong>2</strong> baños</div>
+            </div>
+            <p class="card-precio">
+              <small>Desde</small>
+              [COMPLETAR: precio]
+            </p>
+            <div class="card-ctas">
+              <a href="contacto.html?lote=premium-vista" class="btn btn-secondary">Quiero conocer el lote</a>
+              <a href="contacto.html" class="btn btn-primary">Quiero asesorarme</a>
+            </div>
+          </div>
+        </article>
+
+
+      </div><!-- /productos-grid -->
+
+      <!-- Ver más / CTA consulta -->
+      <div class="ver-mas-wrap">
+        <p style="color:#888;font-size:.9rem;margin-bottom:1.25rem;">¿No encontraste lo que buscás? Consultanos — tenemos lotes en desarrollo que no están publicados aún.</p>
+        <a href="contacto.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-comments" aria-hidden="true"></i> Consultá por disponibilidad
+        </a>
+      </div>
+
+    </div><!-- /container -->
+  </main>
+
+
+  <!-- ============================================
+       BANNER CTA INFERIOR
+  ============================================= -->
+  <section class="cierre-section section-pad" aria-label="Llamado a visitar el predio">
+    <div class="container">
+      <span class="section-label" style="color:var(--beige-tierra);">Primera visita sin cargo</span>
+      <h2>Visitá el predio y elegí tu lote en persona</h2>
+      <p>La mejor forma de elegir tu terreno es vivirlo. Coordinamos una recorrida guiada a Ruta Provincial 47 Km 3, General Rodríguez, de martes a domingo de 9 a 18 hs.</p>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+        <a href="contacto.html" class="btn btn-accent btn-lg">
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Agendar visita
+        </a>
+        <!-- placeholder: completar con número de WhatsApp real -->
+        <a href="https://wa.me/[COMPLETAR-NUMERO-WA]?text=Hola%2C%20quiero%20agendar%20una%20visita%20al%20predio." class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       FOOTER
+  ============================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-name">Cabañas del Horizonte</span>
+          <span class="logo-tagline">Tu terreno · Tu cabaña · Tu lugar</span>
+          <p>Desarrollamos terrenos con cabaña incluida en Ruta Provincial 47 Km 3, General Rodríguez, Buenos Aires. Naturaleza, inversión y calidad de vida al alcance de tu mano.</p>
+          <div class="footer-social">
+            <a href="[COMPLETAR: URL Instagram]" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="[COMPLETAR: URL Facebook]"  class="social-link" aria-label="Facebook"  target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Catálogo</h4>
+          <ul>
+            <li><a href="catalogo.html?filtro=bosque">Lotes Bosque</a></li>
+            <li><a href="catalogo.html?filtro=laguna">Lotes Laguna</a></li>
+            <li><a href="catalogo.html?filtro=classic">Cabañas Classic</a></li>
+            <li><a href="catalogo.html?filtro=premium">Cabañas Premium</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Nosotros</h4>
+          <ul>
+            <li><a href="nosotros.html">Quiénes somos</a></li>
+            <li><a href="nosotros.html#historia">Nuestra historia</a></li>
+            <li><a href="nosotros.html#valores">Valores</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Información</h4>
+          <ul>
+            <li><a href="index.html#como-funciona">Cómo funciona</a></li>
+            <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+            <li><a href="contacto.html">Agendar visita</a></li>
+            <li><a href="#">Términos y condiciones</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container" style="display:flex;flex-direction:column;gap:.6rem;align-items:center;">
+        <p>&copy; <span id="footer-year"></span> Cabañas del Horizonte. Todos los derechos reservados.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/[COMPLETAR-NUMERO-WA]?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20los%20lotes%20y%20caba%C3%B1as."
+     class="wa-float" aria-label="Contactar por WhatsApp" target="_blank" rel="noopener">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <script src="js/script.js"></script>
+  <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
